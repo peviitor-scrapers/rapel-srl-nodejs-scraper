@@ -10,15 +10,21 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-11-30T18:19:02.688Z_
+_Generated: 2026-12-02T01:08:55.286Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Conducator Auto Transport Rutier De Marfuri
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1736792.html](https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1736792.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -37,12 +43,6 @@ _Generated: 2026-11-30T18:19:02.688Z_
 ### Operator Gestionar Loto
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-gestionar-loto-in-alba-iulia-1735935.html](https://www.jobrapid.ro/locuri-de-munca/operator-gestionar-loto-in-alba-iulia-1735935.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Lucrator Bucatarie (spalator Vase Mari)
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/lucrator-bucatarie-spalator-vase-mari-in-alba-iulia-1735896.html](https://www.jobrapid.ro/locuri-de-munca/lucrator-bucatarie-spalator-vase-mari-in-alba-iulia-1735896.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
