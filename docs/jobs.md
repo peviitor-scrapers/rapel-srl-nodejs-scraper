@@ -10,15 +10,27 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
-## Current Job Listings (10)
+## Current Job Listings (11)
 
-_Generated: 2026-12-04T14:17:52.810Z_
+_Generated: 2026-12-05T15:11:32.339Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Paznic
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/paznic-in-alba-iulia-1737866.html](https://www.jobrapid.ro/locuri-de-munca/paznic-in-alba-iulia-1737866.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Cofetar
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/cofetar-in-alba-iulia-1737772.html](https://www.jobrapid.ro/locuri-de-munca/cofetar-in-alba-iulia-1737772.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -67,11 +79,5 @@ _Generated: 2026-12-04T14:17:52.810Z_
 ### Ambalator Manual
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/ambalator-manual-in-alba-iulia-1736832.html](https://www.jobrapid.ro/locuri-de-munca/ambalator-manual-in-alba-iulia-1736832.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Muncitor Necalificat La Asamblarea, Montarea Pieselor
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-alba-iulia-1736518.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-alba-iulia-1736518.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
