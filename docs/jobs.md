@@ -10,15 +10,27 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (11)
+## Current Job Listings (10)
 
-_Generated: 2026-12-06T15:13:08.722Z_
+_Generated: 2026-12-07T18:24:34.725Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Conducator Auto Transport Rutier De Marfuri
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1738208.html](https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1738208.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Operator La Fabricarea Nutreturilor Combinate
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -31,18 +43,6 @@ _Generated: 2026-12-06T15:13:08.722Z_
 ### Cofetar
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/cofetar-in-alba-iulia-1737772.html](https://www.jobrapid.ro/locuri-de-munca/cofetar-in-alba-iulia-1737772.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Asistent Manager
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/asistent-manager-in-alba-iulia-1737293.html](https://www.jobrapid.ro/locuri-de-munca/asistent-manager-in-alba-iulia-1737293.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Asistent Manager
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/asistent-manager-in-alba-iulia-1737292.html](https://www.jobrapid.ro/locuri-de-munca/asistent-manager-in-alba-iulia-1737292.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -67,12 +67,6 @@ _Generated: 2026-12-06T15:13:08.722Z_
 ### Operator La Prelucrarea Cauciucului
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-la-prelucrarea-cauciucului-in-alba-iulia-1737004.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-prelucrarea-cauciucului-in-alba-iulia-1737004.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Femeie De Serviciu
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1736987.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1736987.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
