@@ -10,15 +10,45 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (11)
+## Current Job Listings (15)
 
-_Generated: 2026-12-08T17:39:07.684Z_
+_Generated: 2026-12-09T19:56:13.921Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Lucrator Comercial
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/lucrator-comercial-in-alba-iulia-1739009.html](https://www.jobrapid.ro/locuri-de-munca/lucrator-comercial-in-alba-iulia-1739009.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Muncitor Necalificat In Industria Confectiilor
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-in-industria-confectiilor-in-alba-iulia-1738988.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-in-industria-confectiilor-in-alba-iulia-1738988.html)
+- **Location:** Industria Confectiilor In Alba Iulia
+- **Status:** scraped
+
+### Desenator Tehnic
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html](https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Inginer Constructii Hidrotehnice
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-alba-iulia-1738818.html](https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-alba-iulia-1738818.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Sofer De Autoturisme Si Camionete
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1738801.html](https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1738801.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -49,12 +79,6 @@ _Generated: 2026-12-08T17:39:07.684Z_
 ### Operator La Fabricarea Nutreturilor Combinate
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Lucrator Gestionar
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/lucrator-gestionar-in-alba-iulia-1737276.html](https://www.jobrapid.ro/locuri-de-munca/lucrator-gestionar-in-alba-iulia-1737276.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
