@@ -10,15 +10,33 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (15)
 
-_Generated: 2026-12-09T19:56:13.921Z_
+_Generated: 2026-12-10T21:56:39.413Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Muncitor Necalificat La Ambalarea Produselor Solide Si Semisolide
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Sofer De Autoturisme Si Camionete
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1739264.html](https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1739264.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Muncitor Necalificat La Spargerea Si Taierea Materialelor De Constructii
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-spargerea-si-taierea-materialelor-de-constructii-in-alba-iulia-1739197.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-spargerea-si-taierea-materialelor-de-constructii-in-alba-iulia-1739197.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -58,21 +76,9 @@ _Generated: 2026-12-09T19:56:13.921Z_
 - **Location:** Alba Iulia
 - **Status:** scraped
 
-### Director General Societate Comerciala
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/director-general-societate-comerciala-in-alba-iulia-1738653.html](https://www.jobrapid.ro/locuri-de-munca/director-general-societate-comerciala-in-alba-iulia-1738653.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
 ### Tehnician Dentar
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html](https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Conducator Auto Transport Rutier De Marfuri
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1738208.html](https://www.jobrapid.ro/locuri-de-munca/conducator-auto-transport-rutier-de-marfuri-in-alba-iulia-1738208.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -91,12 +97,6 @@ _Generated: 2026-12-09T19:56:13.921Z_
 ### Muncitor Necalificat La Asamblarea, Montarea Pieselor
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-alba-iulia-1737166.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-alba-iulia-1737166.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Operator La Prelucrarea Cauciucului
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-la-prelucrarea-cauciucului-in-alba-iulia-1737004.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-prelucrarea-cauciucului-in-alba-iulia-1737004.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
