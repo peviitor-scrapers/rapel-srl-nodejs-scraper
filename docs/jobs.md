@@ -10,11 +10,11 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (15)
+## Current Job Listings (13)
 
-_Generated: 2026-12-10T21:56:39.413Z_
+_Generated: 2026-12-11T22:50:27.384Z_
 
 ### Curier
 
@@ -40,12 +40,6 @@ _Generated: 2026-12-10T21:56:39.413Z_
 - **Location:** Alba Iulia
 - **Status:** scraped
 
-### Lucrator Comercial
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/lucrator-comercial-in-alba-iulia-1739009.html](https://www.jobrapid.ro/locuri-de-munca/lucrator-comercial-in-alba-iulia-1739009.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
 ### Muncitor Necalificat In Industria Confectiilor
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-in-industria-confectiilor-in-alba-iulia-1738988.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-in-industria-confectiilor-in-alba-iulia-1738988.html)
@@ -55,12 +49,6 @@ _Generated: 2026-12-10T21:56:39.413Z_
 ### Desenator Tehnic
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html](https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Inginer Constructii Hidrotehnice
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-alba-iulia-1738818.html](https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-alba-iulia-1738818.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
