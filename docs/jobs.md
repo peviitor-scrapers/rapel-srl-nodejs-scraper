@@ -10,11 +10,11 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
-## Current Job Listings (13)
+## Current Job Listings (11)
 
-_Generated: 2026-12-11T22:50:27.384Z_
+_Generated: 2026-12-12T21:31:45.657Z_
 
 ### Curier
 
@@ -46,12 +46,6 @@ _Generated: 2026-12-11T22:50:27.384Z_
 - **Location:** Industria Confectiilor In Alba Iulia
 - **Status:** scraped
 
-### Desenator Tehnic
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html](https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
 ### Sofer De Autoturisme Si Camionete
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1738801.html](https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1738801.html)
@@ -67,12 +61,6 @@ _Generated: 2026-12-11T22:50:27.384Z_
 ### Tehnician Dentar
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html](https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Operator La Fabricarea Nutreturilor Combinate
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-fabricarea-nutreturilor-combinate-in-alba-iulia-1738140.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
