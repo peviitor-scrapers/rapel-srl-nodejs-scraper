@@ -10,15 +10,45 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
-## Current Job Listings (11)
+## Current Job Listings (15)
 
-_Generated: 2026-12-13T20:52:59.443Z_
+_Generated: 2026-12-15T00:27:51.862Z_
 
 ### Curier
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-alba-iulia-1710210.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Femeie De Serviciu
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Electromecanic
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/electromecanic-in-alba-iulia-1739781.html](https://www.jobrapid.ro/locuri-de-munca/electromecanic-in-alba-iulia-1739781.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Electrician De Intretinere Si Reparatii
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/electrician-de-intretinere-si-reparatii-in-alba-iulia-1739779.html](https://www.jobrapid.ro/locuri-de-munca/electrician-de-intretinere-si-reparatii-in-alba-iulia-1739779.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Fiziokinetoterapeut
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/fiziokinetoterapeut-in-alba-iulia-1739668.html](https://www.jobrapid.ro/locuri-de-munca/fiziokinetoterapeut-in-alba-iulia-1739668.html)
+- **Location:** Alba Iulia
+- **Status:** scraped
+
+### Manipulant Marfuri
+
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/manipulant-marfuri-in-alba-iulia-705702.html](https://www.jobrapid.ro/locuri-de-munca/manipulant-marfuri-in-alba-iulia-705702.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -61,12 +91,6 @@ _Generated: 2026-12-13T20:52:59.443Z_
 ### Tehnician Dentar
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html](https://www.jobrapid.ro/locuri-de-munca/tehnician-dentar-in-alba-iulia-1738430.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Femeie De Serviciu
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
