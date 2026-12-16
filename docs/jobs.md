@@ -12,9 +12,9 @@
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (20)
+## Current Job Listings (18)
 
-_Generated: 2026-12-16T01:53:17.430Z_
+_Generated: 2026-12-16T16:40:47.365Z_
 
 ### Curier
 
@@ -37,12 +37,6 @@ _Generated: 2026-12-16T01:53:17.430Z_
 ### Muncitor Necalificat La Demolarea Cladirilor, Captuseli Zidarie, Placi Mozaic, Faianta, Gresie, Parchet
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-in-alba-iulia-1739969.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-in-alba-iulia-1739969.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
-### Operator Introducere, Validare Si Prelucrare Date
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/operator-introducere-validare-si-prelucrare-date-in-alba-iulia-1739965.html](https://www.jobrapid.ro/locuri-de-munca/operator-introducere-validare-si-prelucrare-date-in-alba-iulia-1739965.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
@@ -82,27 +76,21 @@ _Generated: 2026-12-16T01:53:17.430Z_
 - **Location:** Alba Iulia
 - **Status:** scraped
 
-### Femeie De Serviciu
-
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html)
-- **Location:** Alba Iulia
-- **Status:** scraped
-
 ### Manipulant Marfuri
 
 - **URL:** [https://www.jobrapid.ro/locuri-de-munca/manipulant-marfuri-in-alba-iulia-705702.html](https://www.jobrapid.ro/locuri-de-munca/manipulant-marfuri-in-alba-iulia-705702.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
-### Muncitor Necalificat La Ambalarea Produselor Solide Si Semisolide
+### Femeie De Serviciu
 
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html)
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-alba-iulia-1737039.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
-### Sofer De Autoturisme Si Camionete
+### Muncitor Necalificat La Ambalarea Produselor Solide Si Semisolide
 
-- **URL:** [https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1739264.html](https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-alba-iulia-1739264.html)
+- **URL:** [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-ambalarea-produselor-solide-si-semisolide-in-alba-iulia-1739270.html)
 - **Location:** Alba Iulia
 - **Status:** scraped
 
