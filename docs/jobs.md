@@ -10,8 +10,8 @@
 | Location | JUD. ALBA, SAT RĂHĂU MUN. SEBEŞ, STR. PRINCIPALA, NR.1 |
 | Website | [https://www.rapel.biz](https://www.rapel.biz) |
 | Careers | [https://www.rapel.biz](https://www.rapel.biz) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-31T13:53:33.683Z_
+_Generated: 2027-01-01T14:30:20.760Z_
